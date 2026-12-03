@@ -1,3 +1,4 @@
+
 <div align="center">
 
 # 🎭 Face Swap Studio
@@ -313,7 +314,7 @@ Add your own sample images to `screenshots/` and keep the filenames below in syn
 
 | Source | Target | Result |
 |:---:|:---:|:---:|
-| ![Source image](screenshots/source.jpg) | ![Target image](screenshots/target.jpg) | ![Swapped result](screenshots/result.jpg) |
+| ![Source image](<img width="300" height="400" alt="src_images" src="https://github.com/user-attachments/assets/0b42eef9-8a68-41dd-b17c-7fde1ad9ebf4" />) | ![Target image](screenshots/target.jpg) | ![Swapped result](screenshots/result.jpg) |
 
 </div>
 
