@@ -1,4 +1,3 @@
-
 <div align="center">
 
 # 🎭 Face Swap Studio
@@ -308,17 +307,15 @@ http://127.0.0.1:5000
 
 ## 🖼️ Example Results
 
-Add your own sample images to `screenshots/` and keep the filenames below in sync with the repository.
-
 <div align="center">
 
 | Source | Target | Result |
 |:---:|:---:|:---:|
-| ![Source image](<img width="300" height="400" alt="src_images" src="https://github.com/user-attachments/assets/0b42eef9-8a68-41dd-b17c-7fde1ad9ebf4" />) | ![Target image](screenshots/target.jpg) | ![Swapped result](screenshots/result.jpg) |
+| <img width="300" height="400" alt="Source image" src="https://github.com/user-attachments/assets/8b56b040-d6ea-46a4-8899-234d453c73eb"> | <img width="387" height="516" alt="Target image" src="https://github.com/user-attachments/assets/64a1daf8-79d9-41b1-8803-3711e6a2f2cc"> | <img width="300" height="400" alt="Result image" src="https://github.com/user-attachments/assets/ef86c94c-3541-4a19-b9ff-2112a4f896d3"> |
 
 </div>
 
-> 💡 If you have not added sample images yet, remove this section or add the images before publishing so the README does not display broken image links.
+> 💡 To showcase your own results, replace the image URLs above with links to your own sample outputs.
 
 ---
 
