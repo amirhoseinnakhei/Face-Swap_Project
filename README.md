@@ -399,7 +399,7 @@ The following points are worth addressing before treating the implementation as 
 
 ## 👨‍💻 Author
 
-**Amirhossein Nakhai**
+**Amirhossein Nakhei**
 
 ---
 
