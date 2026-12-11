@@ -236,8 +236,8 @@ Replace `YOUR_USERNAME` with your GitHub username.
 <summary><b>Windows</b></summary>
 
 ```bash
-python -m venv venv
-venv\Scripts\activate
+.venv\Scripts\activate.bat
+python app.py
 ```
 </details>
 
